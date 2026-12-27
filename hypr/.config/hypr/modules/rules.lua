@@ -109,7 +109,11 @@ for w = 5, 8 do
 	})
 end
 
-hl.workspace_rule({ workspace = "special:scratchpad", on_created_empty = "foot" })
+hl.on("workspace.created", function(ws)
+	if ws.name == "special:scratchpad" and ws.is_empty then
+		hl.exec_cmd("foot")
+	end
+end)
 
 hl.window_rule({
 	name = "obsidian",

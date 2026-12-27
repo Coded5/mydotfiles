@@ -10,8 +10,3 @@ hl.monitor({
 	position = "0x0",
 	scale = "1.2",
 })
-
-hl.device({
-    name = "pixa3835:00-093a:3835-touchpad",
-    sensitivity = 0.2
-})
