@@ -1,6 +1,6 @@
 ---
 description: Plans features and breaks them into tasks before any code is written
-model: openai/gpt-6.1-sol
+model: openai/gpt-6.2-sol
 request:
   body:
     reasoningEffort: medium
