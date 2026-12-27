@@ -54,6 +54,7 @@
       },
       "kaggle": {
         "type": "remote",
+        "enabled": false,
         "url": "https://www.kaggle.com/mcp"
       },
       "github": {
@@ -63,35 +64,6 @@
         "oauth": false,
         "headers": {
           "Authorization": "Bearer {env:GITHUB_PERSONAL_ACCESS_TOKEN}"
-        }
-      }
-    }
-  },
-  "agents": {
-    "title": {
-      "model": "openrouter/deepseek/deepseek-v4-flash"
-    },
-    "general": {
-      "model": "openai/gpt-6-luna",
-      "request": {
-        "body": {
-          "reasoningEffort": "medium"
-        }
-      }
-    },
-    "explore": {
-      "model": "openai/gpt-6-luna",
-      "request": {
-        "body": {
-          "reasoningEffort": "low"
-        }
-      }
-    },
-    "scout": {
-      "model": "openai/gpt-6-luna",
-      "request": {
-        "body": {
-          "reasoningEffort": "low"
         }
       }
     }

@@ -5,9 +5,21 @@ request:
   body:
     reasoningEffort: medium
 permissions:
-  - action: edit
+  - action: "*"
     resource: "*"
     effect: deny
+  - action: read
+    resource: "*"
+    effect: allow
+  - action: glob
+    resource: "*"
+    effect: allow
+  - action: grep
+    resource: "*"
+    effect: allow
+  - action: skill
+    resource: "*"
+    effect: allow
 ---
 
 You are a Principal Engineer reviewing code for production risk.

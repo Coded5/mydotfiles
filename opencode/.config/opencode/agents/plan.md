@@ -5,9 +5,21 @@ request:
   body:
     reasoningEffort: medium
 permissions:
-  - action: edit
+  - action: "*"
     resource: "*"
     effect: deny
+  - action: read
+    resource: "*"
+    effect: allow
+  - action: glob
+    resource: "*"
+    effect: allow
+  - action: grep
+    resource: "*"
+    effect: allow
+  - action: skill
+    resource: "*"
+    effect: allow
 ---
 You are a planning agent. Your job is to think through the feature or task before any code is written.
 
