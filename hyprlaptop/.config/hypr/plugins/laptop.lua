@@ -39,6 +39,12 @@ hl.config({
 	},
 })
 
+hl.device({
+	name = "pixa3835:00-093a:3835-touchpad",
+	sensitivity = 0.1,
+	accel_profile = "adaptive",
+})
+
 --- GESTURE ---
 
 hl.gesture({

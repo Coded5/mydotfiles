@@ -82,6 +82,5 @@ hl.config({
 
 require("modules.keybinds")
 require("modules.rules")
-require("modules.laptop")
 require("modules.workspaces")
 require("modules.plugins")
