@@ -29,13 +29,13 @@
         }
       }
     },
-    "deepseek": {},
-    "copilot": {},
-    "openai": {
+    "deepseek": {
       "settings": {
-        "baseURL": "http://127.0.0.1:8787/w/opencode/openai/v1"
+        "apiKey": "{env:DEEPSEEK_API_KEY}"
       }
     },
+    "copilot": {},
+    "openai": {},
     "anthropic": {
       "settings": {
         "baseURL": "http://127.0.0.1:8787/w/opencode/anthropic/v1"
@@ -44,11 +44,26 @@
   },
   "mcp": {
     "servers": {
-      "caveman": {
+      "playwright": {
         "type": "local",
         "command": [
-          "/home/kami/.caveman/bin/caveman-mcp"
-        ]
+          "npx",
+          "@playwright/mcp@latest"
+        ],
+        "enabled": true
+      },
+      "kaggle": {
+        "type": "remote",
+        "url": "https://www.kaggle.com/mcp"
+      },
+      "github": {
+        "type": "remote",
+        "url": "https://api.githubcopilot.com/mcp/",
+        "enabled": true,
+        "oauth": false,
+        "headers": {
+          "Authorization": "Bearer {env:GITHUB_PERSONAL_ACCESS_TOKEN}"
+        }
       }
     }
   },
@@ -83,12 +98,6 @@
   },
   "plugins": [
     "@dietrichgebert/ponytail",
-    "@prevalentware/opencode-goal-plugin@0.1.55",
-    "@slkiser/opencode-quota@5.0.1",
-    "./plugins/caveman"
-  ],
-  "instructions": [
-    "README.md",
-    "AGENTS.md"
+    "@slkiser/opencode-quota@5.0.1"
   ]
 }

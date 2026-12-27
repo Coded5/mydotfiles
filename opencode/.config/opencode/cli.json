@@ -27,8 +27,5 @@
     "volume": 0.4,
     "sound_pack": "opencode.default"
   },
-  "plugins": [
-    "@prevalentware/opencode-goal-plugin@0.1.55",
-    "@slkiser/opencode-quota@5.0.1"
-  ]
+  "plugins": ["@slkiser/opencode-quota@5.0.1"]
 }

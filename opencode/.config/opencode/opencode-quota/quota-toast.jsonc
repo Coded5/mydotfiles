@@ -1,0 +1,4 @@
+{
+  "showSessionTokens": true,
+  "sessionTokenScope": "tree",
+}
