@@ -52,5 +52,9 @@ hl.on("workspace.active", function(ws)
         hl.exec_cmd(
             "hyprctl hyprpaper wallpaper 'eDP-1, " .. wp .. ", cover'"
         )
+
+        hl.exec_cmd(
+            "hyprctl hyprpaper wallpaper 'HDMI-A-1, " .. wp .. ", cover'"
+        )
     end
 end)
