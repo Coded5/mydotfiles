@@ -113,7 +113,7 @@
     },
 
     "battery": {
-        "interval": 30,
+        "interval": 10,
         "format": "{capacity}% {icon} ",
         "smooth-power": true,
         "smooth-power-time-constant": 240,
@@ -121,19 +121,11 @@
             "warning": 30,
             "critical": 15
         },
-
-        // "events": {
-        //     "on-discharging-warning": "notify-send -u normal 'Low Battery'",
-        //     "on-discharging-critical": "notify-send -u critical 'Very Low Battery'",
-        //     "on-charging-100": "notify-send -u normal 'Battery Full!'",
-        //     "on-discharging": "notify-send -u normal 'Power Switch' Discharging",
-        //     "on-charging": "notify-send -u normal 'Power Switch' Charging"
-        // },
-
         "format-icons": {
             "default": ["󰂎", "󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
             "charging": ["󰢟", "󰢜", "󰂆", "󰂇", "󰂈", "󰢝", "󰂉", "󰢞", "󰂊", "󰂋", "󰂅"]
-        }
+        },
+        "tooltip-format": "{timeTo}\nPower draw: {power:.1f}W"
     },
 
     "temperature": {
