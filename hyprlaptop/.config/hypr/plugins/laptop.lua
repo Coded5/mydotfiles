@@ -47,6 +47,12 @@ hl.device({
 
 --- GESTURE ---
 
+hl.config({
+	gestures = {
+		workspace_swipe_min_speed_to_force = 0,
+	},
+})
+
 hl.gesture({
 	fingers = 3,
 	direction = "horizontal",

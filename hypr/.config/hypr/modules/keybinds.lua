@@ -16,11 +16,11 @@ hl.bind(mainMod .. "+ SHIFT + K", hl.dsp.window.move({ direction = "up" }))
 hl.bind(mainMod .. "+ SHIFT + J", hl.dsp.window.move({ direction = "down" }))
 
 -- Workspaces
--- for i = 1, 10 do
--- 	local key = i % 10 -- 10 maps to key 0
--- 	hl.bind(mainMod .. " + " .. key, hl.dsp.focus({ workspace = i }))
--- 	hl.bind(mainMod .. " + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
--- end
+for i = 1, 10 do
+	local key = i % 10 -- 10 maps to key 0
+	hl.bind(mainMod .. " + " .. key, hl.dsp.focus({ workspace = i }))
+	hl.bind(mainMod .. " + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
+end
 
 -- Close window
 hl.bind(mainMod .. "+ C", hl.dsp.window.close())
